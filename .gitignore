@@ -1,0 +1,12 @@
+# 上游参考克隆（独立 fork 仓库，不纳入本学习仓库）
+pi/
+
+# 依赖
+node_modules/
+
+# VitePress 构建产物与缓存
+c-pi/docs/.vitepress/dist/
+c-pi/docs/.vitepress/cache/
+
+# 日志
+*.log
