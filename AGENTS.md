@@ -8,9 +8,9 @@
 ## 1. 项目定位与目录布局
 
 ```
-D:\agent study\pi-study\          ← 工作区根目录（本文件所在位置）
+D:\agent study\pi-study\          ← 工作区根目录（本文件所在位置；自身是 git 仓库，remote origin = https://github.com/surplusure/pi-study）
 ├── AGENTS.md                     ← 本文件：整个学习项目的背景知识与约定
-├── pi\                           ← 上游 Pi 代码仓库的本地克隆（学习对象 / 参考源码）
+├── pi\                           ← 上游 Pi 代码仓库的本地克隆（学习对象 / 参考源码；独立 fork 仓库，被根 .gitignore 排除，不纳入 pi-study）
 └── c-pi\                         ← 学习工作区（自己动手复刻、写文档的地方）
     └── docs\                     ← VitePress 文档站：所有学习文档放这里
 ```
